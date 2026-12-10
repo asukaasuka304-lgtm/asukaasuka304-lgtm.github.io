@@ -1,0 +1,17 @@
+body {
+  text-align: center;
+ background-image: url("background.jpg");
+ background-size: cover;
+}
+h1 {
+  color: #b52b36;
+}
+input, button {
+  padding: 10px;
+  font-size: 16px;
+}
+button {
+  background-color: #b52b36;
+  color: white;
+  border: none;
+}
