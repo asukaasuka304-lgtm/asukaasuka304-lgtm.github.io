@@ -1,0 +1,61 @@
+.picture {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 50px;
+    color: white;
+    text-align: center;
+}
+p {
+    text-align: center;
+        color: white;
+        font-size: 20px;
+}
+body {
+    background-image: url("images/background.jpg");
+    background-size: cover;
+}
+.photo {
+    width: 45%;
+    position: relative;
+}
+
+.photo img {
+    width: 100%;
+    display: block;
+    border: 5px solid white;
+    box-sizing: border-box;
+}
+.spot {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+}
+.spot1 {
+    top: 8%;
+    left: 76%;
+}
+
+.spot2 {
+    top: 8%;
+    left: 40%;
+}
+
+.spot3 {
+    top: 70%;
+    left: 80%;
+}
+
+.spot4 {
+    top: 80%;
+    left: 28%;
+}
+
+.spot5 {
+    top: 35%;
+    left: 30%;
+}
